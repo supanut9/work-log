@@ -1,20 +1,20 @@
 {
-  "captured_at": "2026-10-22T17:17:56.356Z",
+  "captured_at": "2026-12-07T06:57:22.024Z",
   "fetch_performed": false,
   "db_write_performed": false,
   "source": "scanner",
   "totals": {
-    "configured_projects": 27,
-    "git_projects": 23,
-    "clean_git_projects": 13,
-    "dirty_projects": 8,
-    "commits_left_to_push_projects": 3,
+    "configured_projects": 30,
+    "git_projects": 30,
+    "clean_git_projects": 20,
+    "dirty_projects": 1,
+    "commits_left_to_push_projects": 2,
     "behind_projects": 0,
     "divergent_projects": 0,
-    "missing_origin_projects": 1,
+    "missing_origin_projects": 7,
     "fetch_failed_projects": 0,
     "missing_path_projects": 0,
-    "no_task_board_projects": 10,
+    "no_task_board_projects": 13,
     "no_phase_docs_projects": 5
   },
   "projects": [
@@ -60,8 +60,8 @@
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
-      "last_commit_hash": "5ce4822",
-      "last_commit_subject": "docs(record): [portfolio-manager-web] [PM-055] record Thai news translation",
+      "last_commit_hash": "c193b66",
+      "last_commit_subject": "log: [PM-071] manual net invested fix",
       "remote_url": "git@github.com-supanut9:supanut9/work-log.git",
       "attention": "dirty"
     },
@@ -129,9 +129,8 @@
         "active"
       ],
       "tech": [
-        "go",
-        "postgres",
-        "redis"
+        "rust",
+        "postgres"
       ],
       "task_board": "../docs/auth/phase-1-task-board.md",
       "phase_docs": [
@@ -158,8 +157,8 @@
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
-      "last_commit_hash": "5f6cafa",
-      "last_commit_subject": "feat(provider): [PM-039] show the provider's account chooser on login",
+      "last_commit_hash": "44982de",
+      "last_commit_subject": "fix(cleanup): [AUTH-050] prune expired authentication records daily",
       "remote_url": "git@github.com-supanut9:supanut9/auth-server.git",
       "attention": ""
     },
@@ -194,15 +193,15 @@
       "exists": true,
       "is_git_repo": true,
       "branch": "main",
-      "dirty_files": 10,
+      "dirty_files": 0,
       "ahead": 0,
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
       "last_commit_hash": "103aa77",
       "last_commit_subject": "feat(examples): [ai-engineering-system] scaffold astro reference example",
-      "remote_url": "https://github.com/supanut9/ai-engineering-system.git",
-      "attention": "dirty"
+      "remote_url": "git@github.com-supanut9:supanut9/ai-engineering-system.git",
+      "attention": ""
     },
     {
       "id": "cms-admin",
@@ -210,7 +209,7 @@
       "path": "../cms-admin",
       "enabled": true,
       "product": "cms",
-      "repo_kind": "root_folder",
+      "repo_kind": "nested_git",
       "app_kind": "admin",
       "tags": [
         "frontend",
@@ -239,17 +238,17 @@
       ],
       "absolute_path": "/Users/supanut.tan/projects/supanut9/cms-admin",
       "exists": true,
-      "is_git_repo": false,
-      "branch": null,
+      "is_git_repo": true,
+      "branch": "main",
       "dirty_files": 0,
       "ahead": null,
       "behind": null,
       "has_origin": false,
-      "fetch_status": "not_git",
-      "last_commit_hash": null,
-      "last_commit_subject": null,
+      "fetch_status": "missing_origin",
+      "last_commit_hash": "7525148",
+      "last_commit_subject": "chore(bootstrap): [cms-admin] put existing cms-admin code under version control",
       "remote_url": null,
-      "attention": ""
+      "attention": "missing origin"
     },
     {
       "id": "cms-api",
@@ -257,7 +256,7 @@
       "path": "../cms-api",
       "enabled": true,
       "product": "cms",
-      "repo_kind": "root_folder",
+      "repo_kind": "nested_git",
       "app_kind": "api",
       "tags": [
         "backend",
@@ -285,17 +284,17 @@
       ],
       "absolute_path": "/Users/supanut.tan/projects/supanut9/cms-api",
       "exists": true,
-      "is_git_repo": false,
-      "branch": null,
+      "is_git_repo": true,
+      "branch": "main",
       "dirty_files": 0,
       "ahead": null,
       "behind": null,
       "has_origin": false,
-      "fetch_status": "not_git",
-      "last_commit_hash": null,
-      "last_commit_subject": null,
+      "fetch_status": "missing_origin",
+      "last_commit_hash": "656cf55",
+      "last_commit_subject": "chore(bootstrap): [cms-api] put existing cms-api code under version control",
       "remote_url": null,
-      "attention": ""
+      "attention": "missing origin"
     },
     {
       "id": "community-api",
@@ -586,7 +585,7 @@
       "fetch_status": "not_fetched",
       "last_commit_hash": "de34b9a",
       "last_commit_subject": "feat(feedback): [INT-262] expose learner feedback reads",
-      "remote_url": "https://github.com/supanut9/interview-api.git",
+      "remote_url": "git@github.com-supanut9:supanut9/interview-api.git",
       "attention": "commits to push"
     },
     {
@@ -627,15 +626,15 @@
       "exists": true,
       "is_git_repo": true,
       "branch": "main",
-      "dirty_files": 2,
-      "ahead": 7,
+      "dirty_files": 0,
+      "ahead": 0,
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
       "last_commit_hash": "bd106d8",
       "last_commit_subject": "fix(shell): [INT-268] route inert controls to real surfaces",
-      "remote_url": "https://github.com/supanut9/interview-web.git",
-      "attention": "commits to push"
+      "remote_url": "git@github.com-supanut9:supanut9/interview-web.git",
+      "attention": ""
     },
     {
       "id": "knowledge-api",
@@ -721,7 +720,7 @@
       "exists": true,
       "is_git_repo": true,
       "branch": "main",
-      "dirty_files": 6,
+      "dirty_files": 0,
       "ahead": 0,
       "behind": 0,
       "has_origin": true,
@@ -729,7 +728,7 @@
       "last_commit_hash": "126ba6a",
       "last_commit_subject": "fix(api): tolerate knowledge-api unavailability in getMe",
       "remote_url": "git@github.com-supanut9:supanut9/knowledge-web.git",
-      "attention": "dirty"
+      "attention": ""
     },
     {
       "id": "language-api",
@@ -768,7 +767,7 @@
       "exists": true,
       "is_git_repo": true,
       "branch": "main",
-      "dirty_files": 2,
+      "dirty_files": 0,
       "ahead": 0,
       "behind": 0,
       "has_origin": true,
@@ -776,7 +775,7 @@
       "last_commit_hash": "236dc4d",
       "last_commit_subject": "content(placement): [LANG-355] add C1/C2 placement questions for all 6 languages",
       "remote_url": "git@github.com-supanut9:supanut9/language-api.git",
-      "attention": "dirty"
+      "attention": ""
     },
     {
       "id": "language-web",
@@ -817,15 +816,15 @@
       "exists": true,
       "is_git_repo": true,
       "branch": "main",
-      "dirty_files": 1,
-      "ahead": 0,
+      "dirty_files": 0,
+      "ahead": 2,
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
-      "last_commit_hash": "21be86a",
-      "last_commit_subject": "fix(security): [LANG-356] bump better-auth 1.6.9 -> 1.6.14 (CVE-2026-45337)",
+      "last_commit_hash": "a1be5cd",
+      "last_commit_subject": "chore(build): [LANG-357] stop tracking tsconfig.tsbuildinfo",
       "remote_url": "git@github.com-supanut9:supanut9/language-web.git",
-      "attention": "dirty"
+      "attention": "commits to push"
     },
     {
       "id": "office-empire-simulator",
@@ -908,15 +907,15 @@
       "exists": true,
       "is_git_repo": true,
       "branch": "main",
-      "dirty_files": 18,
+      "dirty_files": 0,
       "ahead": 0,
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
       "last_commit_hash": "764c0ac",
       "last_commit_subject": "fix(terminal): grab focus so typed keys actually reach the PTY",
-      "remote_url": "https://github.com/supanut9/orchestra.git",
-      "attention": "dirty"
+      "remote_url": "git@github.com-supanut9:supanut9/orchestra.git",
+      "attention": ""
     },
     {
       "id": "portal-api",
@@ -1036,15 +1035,15 @@
       "exists": true,
       "is_git_repo": true,
       "branch": "main",
-      "dirty_files": 4,
-      "ahead": 8,
+      "dirty_files": 0,
+      "ahead": 0,
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
       "last_commit_hash": "295bd3c",
       "last_commit_subject": "feat(presence): [COMM-045] add workspace map presence",
       "remote_url": "git@github.com-supanut9:supanut9/realtime-service.git",
-      "attention": "commits to push"
+      "attention": ""
     },
     {
       "id": "trading-api",
@@ -1052,7 +1051,7 @@
       "path": "../trading-api",
       "enabled": true,
       "product": "trading",
-      "repo_kind": "root_folder",
+      "repo_kind": "nested_git",
       "app_kind": "api",
       "tags": [
         "backend",
@@ -1073,17 +1072,17 @@
       ],
       "absolute_path": "/Users/supanut.tan/projects/supanut9/trading-api",
       "exists": true,
-      "is_git_repo": false,
-      "branch": null,
+      "is_git_repo": true,
+      "branch": "main",
       "dirty_files": 0,
       "ahead": null,
       "behind": null,
       "has_origin": false,
-      "fetch_status": "not_git",
-      "last_commit_hash": null,
-      "last_commit_subject": null,
+      "fetch_status": "missing_origin",
+      "last_commit_hash": "f6c8f1e",
+      "last_commit_subject": "chore(bootstrap): [trading-api] put existing trading-api code under version control",
       "remote_url": null,
-      "attention": ""
+      "attention": "missing origin"
     },
     {
       "id": "trading-web",
@@ -1091,7 +1090,7 @@
       "path": "../trading-web",
       "enabled": true,
       "product": "trading",
-      "repo_kind": "root_folder",
+      "repo_kind": "nested_git",
       "app_kind": "web",
       "tags": [
         "frontend",
@@ -1114,17 +1113,17 @@
       ],
       "absolute_path": "/Users/supanut.tan/projects/supanut9/trading-web",
       "exists": true,
-      "is_git_repo": false,
-      "branch": null,
+      "is_git_repo": true,
+      "branch": "main",
       "dirty_files": 0,
       "ahead": null,
       "behind": null,
       "has_origin": false,
-      "fetch_status": "not_git",
-      "last_commit_hash": null,
-      "last_commit_subject": null,
+      "fetch_status": "missing_origin",
+      "last_commit_hash": "dea03a6",
+      "last_commit_subject": "chore(bootstrap): [trading-web] put existing trading-web code under version control",
       "remote_url": null,
-      "attention": ""
+      "attention": "missing origin"
     },
     {
       "id": "macro-web",
@@ -1235,8 +1234,8 @@
       "behind": 0,
       "has_origin": true,
       "fetch_status": "not_fetched",
-      "last_commit_hash": "8fc7617",
-      "last_commit_subject": "feat(insights): [PM-056] [PM-057] add performance history and My news",
+      "last_commit_hash": "2e2f081",
+      "last_commit_subject": "fix(invested): [PM-071] manual net invested drives Performance and grows with later cash",
       "remote_url": "git@github.com-supanut9:supanut9/portfolio-manager-web.git",
       "attention": ""
     },
@@ -1280,6 +1279,168 @@
       "last_commit_hash": "f7dffd1",
       "last_commit_subject": "fix(android): [PM-043] launch like Google's twa-basic; report version; release script",
       "remote_url": "git@github.com-supanut9:supanut9/folio-android.git",
+      "attention": ""
+    },
+    {
+      "id": "devlab-web",
+      "name": "devlab-web",
+      "path": "../devlab-web",
+      "enabled": true,
+      "product": "devlab",
+      "repo_kind": "nested_git",
+      "app_kind": "web",
+      "tags": [
+        "frontend",
+        "devtools",
+        "devlab",
+        "active"
+      ],
+      "tech": [
+        "nextjs",
+        "react",
+        "typescript",
+        "tailwind",
+        "vitest",
+        "bun"
+      ],
+      "task_board": null,
+      "phase_docs": [
+        "../../supanut9-devlab-awo/devlab-plan.md",
+        "../../supanut9-devlab-awo/docs/product/idea.md"
+      ],
+      "architecture_docs": [
+        "../../supanut9-devlab-awo/devlab-plan.md"
+      ],
+      "runbooks": [
+        "../docs/deploy/vercel-deploy-runbook.md"
+      ],
+      "branch_policy": "main_verified_slice",
+      "push_policy": "push_after_verified_slice",
+      "milestone_git_tags": "phase_closeout",
+      "stats": [
+        "git_health",
+        "progress_health"
+      ],
+      "absolute_path": "/Users/supanut.tan/projects/supanut9/devlab-web",
+      "exists": true,
+      "is_git_repo": true,
+      "branch": "main",
+      "dirty_files": 0,
+      "ahead": null,
+      "behind": null,
+      "has_origin": false,
+      "fetch_status": "missing_origin",
+      "last_commit_hash": "980a1d6",
+      "last_commit_subject": "docs(bootstrap): [devlab-web] add AGENTS.md agent instructions",
+      "remote_url": null,
+      "attention": "missing origin"
+    },
+    {
+      "id": "pdf-web",
+      "name": "pdf-web",
+      "path": "../pdf-web",
+      "enabled": true,
+      "product": "pdf",
+      "repo_kind": "nested_git",
+      "app_kind": "web",
+      "tags": [
+        "frontend",
+        "pdf",
+        "tools",
+        "active"
+      ],
+      "tech": [
+        "nextjs",
+        "react",
+        "typescript",
+        "tailwind",
+        "pdf-lib",
+        "pdfjs",
+        "vitest",
+        "bun"
+      ],
+      "task_board": null,
+      "phase_docs": [
+        "../../supanut9-pdf-awo/pdf-plan.md"
+      ],
+      "architecture_docs": [
+        "../../supanut9-pdf-awo/pdf-plan.md"
+      ],
+      "runbooks": [
+        "../docs/deploy/vercel-deploy-runbook.md"
+      ],
+      "branch_policy": "main_verified_slice",
+      "push_policy": "push_after_verified_slice",
+      "milestone_git_tags": "phase_closeout",
+      "stats": [
+        "git_health",
+        "progress_health"
+      ],
+      "absolute_path": "/Users/supanut.tan/projects/supanut9/pdf-web",
+      "exists": true,
+      "is_git_repo": true,
+      "branch": "main",
+      "dirty_files": 0,
+      "ahead": null,
+      "behind": null,
+      "has_origin": false,
+      "fetch_status": "missing_origin",
+      "last_commit_hash": "bd6cc83",
+      "last_commit_subject": "Merge branch 'feature/PDF-T22'",
+      "remote_url": null,
+      "attention": "missing origin"
+    },
+    {
+      "id": "game-forge",
+      "name": "game-forge",
+      "path": "../game-forge",
+      "enabled": true,
+      "product": "game-forge",
+      "repo_kind": "nested_git",
+      "app_kind": "workspace-template",
+      "tags": [
+        "games",
+        "ai-workflow",
+        "awo",
+        "template",
+        "active"
+      ],
+      "tech": [
+        "bun",
+        "typescript",
+        "phaser",
+        "vite",
+        "awo",
+        "json-schema"
+      ],
+      "task_board": null,
+      "phase_docs": [
+        "../game-forge-plan.md"
+      ],
+      "architecture_docs": [
+        "../game-forge/AGENTS.md",
+        "../game-forge/README.md"
+      ],
+      "runbooks": [],
+      "branch_policy": "main_verified_slice",
+      "push_policy": "push_after_verified_slice",
+      "milestone_git_tags": "release_only",
+      "stats": [
+        "git_health",
+        "progress_health"
+      ],
+      "absolute_path": "/Users/supanut.tan/projects/supanut9/game-forge",
+      "exists": true,
+      "is_git_repo": true,
+      "branch": "main",
+      "dirty_files": 0,
+      "ahead": 0,
+      "behind": 0,
+      "has_origin": true,
+      "fetch_status": "not_fetched",
+      "last_commit_hash": "18ed7c1",
+      "last_commit_subject": "ci(template): [game-forge] [GF-007] use actions/checkout v7 (Node 24)",
+      "remote_url": "git@github.com-supanut9:supanut9/game-forge.git",
       "attention": ""
     }
   ]

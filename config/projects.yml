@@ -76,7 +76,7 @@ projects:
     path: ../cms-admin
     enabled: true
     product: cms
-    repo_kind: root_folder
+    repo_kind: nested_git
     app_kind: admin
     tags: [frontend, admin, active]
     tech: [nextjs, react, typescript, mantine]
@@ -94,7 +94,7 @@ projects:
     path: ../cms-api
     enabled: true
     product: cms
-    repo_kind: root_folder
+    repo_kind: nested_git
     app_kind: api
     tags: [backend, active]
     tech: [fastify, prisma, postgres, typescript]
@@ -400,7 +400,7 @@ projects:
     path: ../trading-api
     enabled: true
     product: trading
-    repo_kind: root_folder
+    repo_kind: nested_git
     app_kind: api
     tags: [backend, active]
     tech: [typescript]
@@ -418,7 +418,7 @@ projects:
     path: ../trading-web
     enabled: true
     product: trading
-    repo_kind: root_folder
+    repo_kind: nested_git
     app_kind: web
     tags: [frontend, active]
     tech: [nextjs, react, typescript]
