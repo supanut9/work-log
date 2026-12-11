@@ -1,6 +1,6 @@
 # Supanut9 Work Log Current Report
 
-Captured: 2026-12-07T06:57:22.024Z
+Captured: 2026-12-11T06:25:54.936Z
 
 Fetch performed: no
 
@@ -10,9 +10,9 @@ Source: scanner
 
 - Configured projects: 30
 - Git projects: 30
-- Clean git projects: 20
-- Dirty projects: 1
-- Projects with commits left to push: 2
+- Clean git projects: 18
+- Dirty projects: 3
+- Projects with commits left to push: 3
 - Behind origin: 0
 - Divergent: 0
 - Missing origin: 7
@@ -25,14 +25,16 @@ Source: scanner
 
 | Project | Product | Branch | Dirty | Ahead | Behind | Origin | Status |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- |
-| `work-log` | tracker | main | 3 | 0 | 0 | yes | dirty |
+| `work-log` | tracker | main | 1 | 0 | 0 | yes | dirty |
+| `auth-server` | auth | main | 1 | 0 | 0 | yes | dirty |
 | `cms-admin` | cms | main | 0 |  |  | no | missing origin |
 | `cms-api` | cms | main | 0 |  |  | no | missing origin |
-| `interview-api` | interview | main | 0 | 1 | 0 | yes | commits to push |
-| `language-web` | language | main | 0 | 2 | 0 | yes | commits to push |
+| `language-api` | language | main | 4 | 1 | 0 | yes | commits to push |
+| `language-web` | language | main | 0 | 1 | 0 | yes | commits to push |
 | `office-empire-simulator` | office-game | main | 0 |  |  | no | missing origin |
 | `trading-api` | trading | main | 0 |  |  | no | missing origin |
 | `trading-web` | trading | main | 0 |  |  | no | missing origin |
+| `portfolio-manager-web` | portfolio | main | 0 | 1 | 0 | yes | commits to push |
 | `devlab-web` | devlab | main | 0 |  |  | no | missing origin |
 | `pdf-web` | pdf | main | 0 |  |  | no | missing origin |
 
@@ -41,15 +43,18 @@ Source: scanner
 
 | Project | Product | Branch | Dirty | Ahead | Behind | Origin | Status |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- |
-| `interview-api` | interview | main | 0 | 1 | 0 | yes | commits to push |
-| `language-web` | language | main | 0 | 2 | 0 | yes | commits to push |
+| `language-api` | language | main | 4 | 1 | 0 | yes | commits to push |
+| `language-web` | language | main | 0 | 1 | 0 | yes | commits to push |
+| `portfolio-manager-web` | portfolio | main | 0 | 1 | 0 | yes | commits to push |
 
 
 ## Dirty Work
 
 | Project | Product | Branch | Dirty | Ahead | Behind | Origin | Status |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- |
-| `work-log` | tracker | main | 3 | 0 | 0 | yes | dirty |
+| `work-log` | tracker | main | 1 | 0 | 0 | yes | dirty |
+| `auth-server` | auth | main | 1 | 0 | 0 | yes | dirty |
+| `language-api` | language | main | 4 | 1 | 0 | yes | commits to push |
 
 
 ## Broken Or Missing Remotes
@@ -123,9 +128,9 @@ Use the task boards and phase docs above as the next-plan source. Projects witho
 
 | Project | Product | Branch | Dirty | Ahead | Behind | Origin | Status |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- |
-| `work-log` | tracker | main | 3 | 0 | 0 | yes | dirty |
+| `work-log` | tracker | main | 1 | 0 | 0 | yes | dirty |
 | `auth-ui` | auth | main | 0 | 0 | 0 | yes | ok |
-| `auth-server` | auth | main | 0 | 0 | 0 | yes | ok |
+| `auth-server` | auth | main | 1 | 0 | 0 | yes | dirty |
 | `ai-engineering-system` | ai-engineering | main | 0 | 0 | 0 | yes | ok |
 | `cms-admin` | cms | main | 0 |  |  | no | missing origin |
 | `cms-api` | cms | main | 0 |  |  | no | missing origin |
@@ -134,12 +139,12 @@ Use the task boards and phase docs above as the next-plan source. Projects witho
 | `form-admin` | forms | main | 0 | 0 | 0 | yes | ok |
 | `form-api` | forms | main | 0 | 0 | 0 | yes | ok |
 | `form-web` | forms | main | 0 | 0 | 0 | yes | ok |
-| `interview-api` | interview | main | 0 | 1 | 0 | yes | commits to push |
+| `interview-api` | interview | main | 0 | 0 | 0 | yes | ok |
 | `interview-web` | interview | main | 0 | 0 | 0 | yes | ok |
 | `knowledge-api` | knowledge | main | 0 | 0 | 0 | yes | ok |
 | `knowledge-web` | knowledge | main | 0 | 0 | 0 | yes | ok |
-| `language-api` | language | main | 0 | 0 | 0 | yes | ok |
-| `language-web` | language | main | 0 | 2 | 0 | yes | commits to push |
+| `language-api` | language | main | 4 | 1 | 0 | yes | commits to push |
+| `language-web` | language | main | 0 | 1 | 0 | yes | commits to push |
 | `office-empire-simulator` | office-game | main | 0 |  |  | no | missing origin |
 | `orchestra` | orchestra | main | 0 | 0 | 0 | yes | ok |
 | `portal-api` | portal | main | 0 | 0 | 0 | yes | ok |
@@ -148,7 +153,7 @@ Use the task boards and phase docs above as the next-plan source. Projects witho
 | `trading-api` | trading | main | 0 |  |  | no | missing origin |
 | `trading-web` | trading | main | 0 |  |  | no | missing origin |
 | `macro-web` | macro | main | 0 | 0 | 0 | yes | ok |
-| `portfolio-manager-web` | portfolio | main | 0 | 0 | 0 | yes | ok |
+| `portfolio-manager-web` | portfolio | main | 0 | 1 | 0 | yes | commits to push |
 | `folio-android` | portfolio | main | 0 | 0 | 0 | yes | ok |
 | `devlab-web` | devlab | main | 0 |  |  | no | missing origin |
 | `pdf-web` | pdf | main | 0 |  |  | no | missing origin |
